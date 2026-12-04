@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "7SEPdA+ZBrE=",
+  "dgSpecHash": "NZ58JjQcemo=",
   "success": true,
-  "projectFilePath": "C:\\distributed-chat\\src\\AuthService\\AuthService.csproj",
+  "projectFilePath": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\AuthService\\AuthService.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\bcrypt.net-next\\4.2.1\\bcrypt.net-next.4.2.1.nupkg.sha512",
     "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\11.0.0\\microsoft.aspnetcore.authentication.jwtbearer.11.0.0.nupkg.sha512",

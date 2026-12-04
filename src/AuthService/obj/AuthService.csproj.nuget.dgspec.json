@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\distributed-chat\\src\\AuthService\\AuthService.csproj": {}
+    "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\AuthService\\AuthService.csproj": {}
   },
   "projects": {
-    "C:\\distributed-chat\\src\\AuthService\\AuthService.csproj": {
+    "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\AuthService\\AuthService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\distributed-chat\\src\\AuthService\\AuthService.csproj",
+        "projectUniqueName": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\AuthService\\AuthService.csproj",
         "projectName": "AuthService",
-        "projectPath": "C:\\distributed-chat\\src\\AuthService\\AuthService.csproj",
+        "projectPath": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\AuthService\\AuthService.csproj",
         "packagesPath": "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\",
-        "outputPath": "C:\\distributed-chat\\src\\AuthService\\obj\\",
+        "outputPath": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\AuthService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

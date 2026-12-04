@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\distributed-chat\\src\\ChatService\\ChatService.csproj": {}
+    "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\ChatService\\ChatService.csproj": {}
   },
   "projects": {
-    "C:\\distributed-chat\\src\\ChatService\\ChatService.csproj": {
+    "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\ChatService\\ChatService.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\distributed-chat\\src\\ChatService\\ChatService.csproj",
+        "projectUniqueName": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\ChatService\\ChatService.csproj",
         "projectName": "ChatService",
-        "projectPath": "C:\\distributed-chat\\src\\ChatService\\ChatService.csproj",
+        "projectPath": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\ChatService\\ChatService.csproj",
         "packagesPath": "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\",
-        "outputPath": "C:\\distributed-chat\\src\\ChatService\\obj\\",
+        "outputPath": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\src\\ChatService\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

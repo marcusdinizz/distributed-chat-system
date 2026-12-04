@@ -69,10 +69,6 @@ services:
       - mongodb
       - redis
 
-  frontend:
-    build: ./src/Frontend
-    container_name: chat_frontend
-
   nginx:
     image: nginx:alpine
     container_name: chat_nginx
@@ -85,7 +81,6 @@ services:
       - auth-2
       - chat-1
       - chat-2
-      - frontend
 
 volumes:
   postgres_data:
