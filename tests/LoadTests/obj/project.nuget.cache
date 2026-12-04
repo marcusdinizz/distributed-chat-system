@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "hTPmOjl1dfs=",
+  "success": true,
+  "projectFilePath": "\\\\wsl.localhost\\Ubuntu\\home\\pattrol\\distributed-chat\\tests\\LoadTests\\LoadTests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.connections.abstractions\\11.0.0\\microsoft.aspnetcore.connections.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.http.connections.client\\11.0.0\\microsoft.aspnetcore.http.connections.client.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.http.connections.common\\11.0.0\\microsoft.aspnetcore.http.connections.common.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.signalr.client\\11.0.0\\microsoft.aspnetcore.signalr.client.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.signalr.client.core\\11.0.0\\microsoft.aspnetcore.signalr.client.core.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.signalr.common\\11.0.0\\microsoft.aspnetcore.signalr.common.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.aspnetcore.signalr.protocols.json\\11.0.0\\microsoft.aspnetcore.signalr.protocols.json.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.0\\microsoft.extensions.dependencyinjection.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.extensions.features\\11.0.0\\microsoft.extensions.features.11.0.0.nupkg.sha512",
+    "C:\\Users\\MarcusViniciusDinizR\\.nuget\\packages\\microsoft.extensions.logging\\11.0.0\\microsoft.extensions.logging.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
