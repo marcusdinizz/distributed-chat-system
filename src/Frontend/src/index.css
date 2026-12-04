@@ -1,0 +1,179 @@
+:root {
+  color-scheme: dark;
+
+  --bg-app: #0b141a;
+  --bg-sidebar: #111b21;
+  --bg-header: #202c33;
+  --bg-surface: #202c33;
+  --bg-surface-hover: #2a3942;
+  --bg-surface-active: #2a3942;
+  --bg-input: #2a3942;
+  --bg-bubble-other: #202c33;
+  --bg-bubble-own: #005c4b;
+
+  --border-subtle: rgba(134, 150, 160, 0.16);
+  --border-strong: rgba(134, 150, 160, 0.34);
+
+  --text-primary: #e9edef;
+  --text-secondary: #d1d7db;
+  --text-muted: #8696a0;
+
+  --accent: #008069;
+  --accent-hover: #006c58;
+  --accent-bright: #00a884;
+  --accent-soft: rgba(0, 168, 132, 0.16);
+
+  --status-connected-bg: rgba(0, 168, 132, 0.14);
+  --status-connected-fg: #53e2b7;
+  --status-connected-border: rgba(0, 168, 132, 0.32);
+
+  --status-warn-bg: rgba(245, 158, 11, 0.14);
+  --status-warn-fg: #fcd34d;
+  --status-warn-border: rgba(245, 158, 11, 0.34);
+
+  --status-error-bg: rgba(239, 68, 68, 0.15);
+  --status-error-fg: #fca5a5;
+  --status-error-border: rgba(239, 68, 68, 0.38);
+
+  --focus-ring: #53e2b7;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.55);
+
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-contrast='high'] {
+  --bg-app: #000000;
+  --bg-sidebar: #000000;
+  --bg-header: #0a0a0a;
+  --bg-surface: #0a0a0a;
+  --bg-surface-hover: #1a1a1a;
+  --bg-surface-active: #1f1f1f;
+  --bg-input: #000000;
+  --bg-bubble-other: #000000;
+  --bg-bubble-own: #003d2e;
+
+  --border-subtle: #ffffff;
+  --border-strong: #ffffff;
+
+  --text-primary: #ffffff;
+  --text-secondary: #ffffff;
+  --text-muted: #e5e5e5;
+
+  --accent: #00e6a8;
+  --accent-hover: #33ffca;
+  --accent-bright: #ffe600;
+  --accent-soft: #1a1a1a;
+
+  --status-connected-bg: #000000;
+  --status-connected-fg: #00ff99;
+  --status-connected-border: #00ff99;
+
+  --status-warn-bg: #000000;
+  --status-warn-fg: #ffe600;
+  --status-warn-border: #ffe600;
+
+  --status-error-bg: #000000;
+  --status-error-fg: #ff6b6b;
+  --status-error-border: #ff6b6b;
+
+  --focus-ring: #ffe600;
+}
+
+@media (prefers-contrast: more) {
+  :root:not([data-contrast='normal']) {
+    --bg-app: #000000;
+    --bg-sidebar: #000000;
+    --bg-header: #0a0a0a;
+    --bg-surface: #0a0a0a;
+    --bg-surface-hover: #1a1a1a;
+    --bg-surface-active: #1f1f1f;
+    --bg-input: #000000;
+    --bg-bubble-other: #000000;
+    --bg-bubble-own: #003d2e;
+    --border-subtle: #ffffff;
+    --border-strong: #ffffff;
+    --text-primary: #ffffff;
+    --text-secondary: #ffffff;
+    --text-muted: #e5e5e5;
+    --accent: #00e6a8;
+    --accent-hover: #33ffca;
+    --accent-bright: #ffe600;
+    --focus-ring: #ffe600;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  block-size: 100%;
+  inline-size: 100%;
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+:where(button, input, textarea, select, a):focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  inline-size: 1px !important;
+  block-size: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
