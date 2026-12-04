@@ -1,0 +1,11 @@
+@AuthService_HostAddress = http://localhost:5227
+
+GET {{AuthService_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{AuthService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

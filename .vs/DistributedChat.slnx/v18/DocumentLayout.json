@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\distributed-chat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|C:\\distributed-chat{B695296A-7A80-48D0-843E-A8F28D748C08}|C:\\distributed-chat\\nginx\\nginx.conf||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{D12EC702-1392-403A-AFC5-962C198A1850}|C:\\distributed-chat{B695296A-7A80-48D0-843E-A8F28D748C08}|solutionrelative:nginx\\nginx.conf||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C291AE0-4AB8-79EF-E3AE-1E6149BF3055}|src\\AuthService\\AuthService.csproj|c:\\distributed-chat\\src\\authservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5C291AE0-4AB8-79EF-E3AE-1E6149BF3055}|src\\AuthService\\AuthService.csproj|solutionrelative:src\\authservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C291AE0-4AB8-79EF-E3AE-1E6149BF3055}|src\\AuthService\\AuthService.csproj|c:\\distributed-chat\\src\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C291AE0-4AB8-79EF-E3AE-1E6149BF3055}|src\\AuthService\\AuthService.csproj|solutionrelative:src\\authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\controllers\\conversationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\controllers\\conversationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d7a5b3a8-44b4-4b53-9a3d-6b5832a8183c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{3a0279d4-1a5c-4f7e-97c2-ec06915e7142}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3a0279d4-1a5c-4f7e-97c2-ec06915e7142}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{3a0279d4-1a5c-4f7e-97c2-ec06915e7142}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "nginx.conf",
+              "DocumentMoniker": "C:\\distributed-chat\\nginx\\nginx.conf",
+              "RelativeDocumentMoniker": "nginx\\nginx.conf",
+              "ToolTip": "C:\\distributed-chat\\nginx\\nginx.conf",
+              "RelativeToolTip": "nginx\\nginx.conf",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwvzsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-30T21:22:31.416Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\ChatService\\Dockerfile",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Dockerfile",
+              "RelativeToolTip": "src\\ChatService\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-30T21:21:57.277Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\AuthService\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\AuthService\\Dockerfile",
+              "ToolTip": "C:\\distributed-chat\\src\\AuthService\\Dockerfile",
+              "RelativeToolTip": "src\\AuthService\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-30T21:21:26.397Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "src\\AuthService\\Program.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\AuthService\\Program.cs",
+              "RelativeToolTip": "src\\AuthService\\Program.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswD0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:19:46.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ChatService\\Program.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Program.cs",
+              "RelativeToolTip": "src\\ChatService\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswDsAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:17:43.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\ChatService\\appsettings.json",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\appsettings.json",
+              "RelativeToolTip": "src\\ChatService\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T21:17:36.109Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "src\\ChatService\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "src\\ChatService\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAswEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:17:25.481Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ConversationsController.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Controllers\\ConversationsController.cs",
+              "RelativeDocumentMoniker": "src\\ChatService\\Controllers\\ConversationsController.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Controllers\\ConversationsController.cs",
+              "RelativeToolTip": "src\\ChatService\\Controllers\\ConversationsController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAswF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:17:04.591Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

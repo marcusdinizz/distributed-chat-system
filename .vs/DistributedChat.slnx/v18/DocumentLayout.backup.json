@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\distributed-chat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|c:\\distributed-chat\\src\\chatservice\\controllers\\conversationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59FE04F6-6DF4-B2F8-20C1-ABCED4FC2A72}|src\\ChatService\\ChatService.csproj|solutionrelative:src\\chatservice\\controllers\\conversationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d7a5b3a8-44b4-4b53-9a3d-6b5832a8183c}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{3a0279d4-1a5c-4f7e-97c2-ec06915e7142}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3a0279d4-1a5c-4f7e-97c2-ec06915e7142}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{3a0279d4-1a5c-4f7e-97c2-ec06915e7142}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ChatService\\Program.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Program.cs",
+              "RelativeToolTip": "src\\ChatService\\Program.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAswEIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:17:43.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\ChatService\\appsettings.json",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\appsettings.json",
+              "RelativeToolTip": "src\\ChatService\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T21:17:36.109Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "src\\ChatService\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "src\\ChatService\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAswEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:17:25.481Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConversationsController.cs",
+              "DocumentMoniker": "C:\\distributed-chat\\src\\ChatService\\Controllers\\ConversationsController.cs",
+              "RelativeDocumentMoniker": "src\\ChatService\\Controllers\\ConversationsController.cs",
+              "ToolTip": "C:\\distributed-chat\\src\\ChatService\\Controllers\\ConversationsController.cs",
+              "RelativeToolTip": "src\\ChatService\\Controllers\\ConversationsController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAswF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T21:17:04.591Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
